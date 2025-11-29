@@ -2,18 +2,713 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<title>ほしーな杯ポイント計算野郎</title>
+<title>いつも配信ありがとうやで</title>
 </head>
 <body>
-  <header>ヘッダー</header>
+  <header>運営さん方、ほしーな杯の開催ありがとうございます。</header>
   <div>
-　　<button>ボタン</button>
-　　<button>ボタン</button>
-    <select id="fruit">
-　　　<option value="orange">Orange</option>
-　　　<option value="lemon">Lemon</option>
-　　　<option value="strawberry">Strawberry</option>
+    <label for="1_place">【1位】</label>
+    <label for="1_name">チーム名：</label>
+    <select id="1_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
 　　</select>
+    <label for="1_kill">キル数：</label>
+    <input type="text" id="1_kill_count">
+    <label for="1_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="1_penalty_bool">
+    <label id="1_pt">ポイント：0pt</label>
 　</div>
+  <div>
+    <label for="2_place">【2位】</label>
+    <label for="2_name">チーム名：</label>
+    <select id="2_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="2_kill">キル数：</label>
+    <input type="text" id="2_kill_count">
+    <label for="2_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="2_penalty_bool">
+    <label id="2_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="3_place">【3位】</label>
+    <label for="3_name">チーム名：</label>
+    <select id="3_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="3_kill">キル数：</label>
+    <input type="text" id="3_kill_count">
+    <label for="3_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="3_penalty_bool">
+    <label id="3_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="4_place">【4位】</label>
+    <label for="4_name">チーム名：</label>
+    <select id="4_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="4_kill">キル数：</label>
+    <input type="text" id="4_kill_count">
+    <label for="4_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="4_penalty_bool">
+    <label id="4_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="5_place">【5位】</label>
+    <label for="5_name">チーム名：</label>
+    <select id="5_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="5_kill">キル数：</label>
+    <input type="text" id="5_kill_count">
+    <label for="5_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="5_penalty_bool">
+    <label id="5_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="6_place">【6位】</label>
+    <label for="6_name">チーム名：</label>
+    <select id="6_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="6_kill">キル数：</label>
+    <input type="text" id="6_kill_count">
+    <label for="6_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="6_penalty_bool">
+    <label id="6_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="7_place">【7位】</label>
+    <label for="7_name">チーム名：</label>
+    <select id="7_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="7_kill">キル数：</label>
+    <input type="text" id="7_kill_count">
+    <label for="7_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="7_penalty_bool">
+    <label id="7_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="8_place">【8位】</label>
+    <label for="8_name">チーム名：</label>
+    <select id="8_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="8_kill">キル数：</label>
+    <input type="text" id="8_kill_count">
+    <label for="8_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="8_penalty_bool">
+    <label id="8_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="9_place">【9位】</label>
+    <label for="9_name">チーム名：</label>
+    <select id="9_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="9_kill">キル数：</label>
+    <input type="text" id="9_kill_count">
+    <label for="9_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="9_penalty_bool">
+    <label id="9_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="10_place">【10位】</label>
+    <label for="10_name">チーム名：</label>
+    <select id="10_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="10_kill">キル数：</label>
+    <input type="text" id="10_kill_count">
+    <label for="10_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="10_penalty_bool">
+    <label id="10_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="11_place">【11位】</label>
+    <label for="11_name">チーム名：</label>
+    <select id="11_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="11_kill">キル数：</label>
+    <input type="text" id="11_kill_count">
+    <label for="11_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="11_penalty_bool">
+    <label id="11_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="12_place">【12位】</label>
+    <label for="12_name">チーム名：</label>
+    <select id="12_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="12_kill">キル数：</label>
+    <input type="text" id="12_kill_count">
+    <label for="12_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="12_penalty_bool">
+    <label id="12_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="13_place">【13位】</label>
+    <label for="13_name">チーム名：</label>
+    <select id="13_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="13_kill">キル数：</label>
+    <input type="text" id="13_kill_count">
+    <label for="13_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="13_penalty_bool">
+    <label id="13_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="14_place">【14位】</label>
+    <label for="14_name">チーム名：</label>
+    <select id="14_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="14_kill">キル数：</label>
+    <input type="text" id="14_kill_count">
+    <label for="14_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="14_penalty_bool">
+    <label id="14_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="15_place">【15位】</label>
+    <label for="15_name">チーム名：</label>
+    <select id="15_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="15_kill">キル数：</label>
+    <input type="text" id="15_kill_count">
+    <label for="15_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="15_penalty_bool">
+    <label id="15_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="16_place">【16位】</label>
+    <label for="16_name">チーム名：</label>
+    <select id="16_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="16_kill">キル数：</label>
+    <input type="text" id="16_kill_count">
+    <label for="16_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="16_penalty_bool">
+    <label id="16_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="17_place">【17位】</label>
+    <label for="17_name">チーム名：</label>
+    <select id="17_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="17_kill">キル数：</label>
+    <input type="text" id="17_kill_count">
+    <label for="17_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="17_penalty_bool">
+    <label id="17_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="18_place">【18位】</label>
+    <label for="18_name">チーム名：</label>
+    <select id="18_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="18_kill">キル数：</label>
+    <input type="text" id="18_kill_count">
+    <label for="18_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="18_penalty_bool">
+    <label id="18_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="19_place">【19位】</label>
+    <label for="19_name">チーム名：</label>
+    <select id="19_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="19_kill">キル数：</label>
+    <input type="text" id="19_kill_count">
+    <label for="19_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="19_penalty_bool">
+    <label id="19_pt">ポイント：0pt</label>
+　</div>
+  <div>
+    <label for="20_place">【20位】</label>
+    <label for="20_name">チーム名：</label>
+    <select id="20_team">
+      <option value="none">選択無し</option>
+      <option value="1">チーム1</option>
+      <option value="2">チーム2</option>
+      <option value="3">チーム3</option>
+      <option value="4">チーム4</option>
+      <option value="5">チーム5</option>
+      <option value="6">チーム6</option>
+      <option value="7">チーム7</option>
+      <option value="8">チーム8</option>
+      <option value="9">チーム9</option>
+      <option value="10">チーム10</option>
+      <option value="11">チーム11</option>
+      <option value="12">チーム12</option>
+      <option value="13">チーム13</option>
+      <option value="14">チーム14</option>
+      <option value="15">チーム15</option>
+      <option value="16">チーム16</option>
+      <option value="17">チーム17</option>
+      <option value="18">チーム18</option>
+      <option value="19">チーム19</option>
+      <option value="20">チーム20</option>
+　　</select>
+    <label for="20_kill">キル数：</label>
+    <input type="text" id="20_kill_count">
+    <label for="20_penalty">ペナルティ有り？：</label>
+    <input type="checkbox" id="20_penalty_bool">
+    <label id="20_pt">ポイント：0pt</label>
+　</div>
+  <button id="calculateButton">計算！</button>
 </body>
+<script>
+  const button = document.getElementById('calculateButton');
+            button.addEventListener('click', function() {
+              for(var i = 0; i < 20; i++)
+              {
+                let dropdown = document.getElementById((i + 1) + '_team').value;
+                let kill = document.getElementById((i + 1) + '_kill_count').value;
+                let bool = document.getElementById((i + 1) + '_penalty_bool').checked;
+                let text = document.getElementById((i + 1) + '_pt');
+                let rank_point = 0;
+                switch(i)
+                {
+                  case 1:
+                    rank_point = 12;
+                    break;
+                  case 2:
+                    rank_point = 9;
+                    break;
+                  case 3:
+                    rank_point = 7;
+                    break;
+                  case 4:
+                    rank_point = 5;
+                    break;
+                  case 5:
+                    rank_point = 4;
+                    break;
+                  case 6:
+                  case 7:
+                    rank_point = 3;
+                    break;
+                  case 8:
+                  case 9:
+                  case 10:
+                    rank_point = 2;
+                    break;
+                  case 11:
+                  case 12:
+                  case 13:
+                  case 14:
+                  case 15:
+                    rank_point = 1;
+                    break;
+                  default:
+                    rank_point = 0;
+                    break;
+                }
+                
+                if(dropdown != 0 && !isNaN(parseInt(kill)))
+                {
+                  let pt = parseInt(kill) + rank_point;
+                  if(bool)
+                  {
+                    text.innerText = `ポイント：${Math.floor(pt)}pt`;
+                  }
+                  else
+                  {
+                    text.innerText = `ポイント：${pt}pt`;
+                  }
+                }
+              }
+            });
+</script>
 </html>
